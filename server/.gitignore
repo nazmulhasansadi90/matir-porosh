@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files — NEVER commit
+.env
+.env.local
+.env.production.local
+
+# Keep example
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# TypeScript incremental compilation
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
